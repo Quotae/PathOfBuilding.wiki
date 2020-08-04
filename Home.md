@@ -1,1 +1,3 @@
-Welcome to the PathOfBuilding wiki!
+Welcome to the PathOfBuilding Community wiki/manual! This page will guide you through getting started using Path of Building, then go into detail about what you can do in each tab. Each tab's page will cover the essential information before going over just about everything that tab can do. If you don't need intricate detail, just read the essentials and move on to the next tab! No need to learn everything if you're just a beginner.
+
+Click any page on the table of contents to the right to get started, or just click [here](jfkds) to head to the Getting Started page.
